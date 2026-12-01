@@ -349,7 +349,7 @@
     githubHref: "https://github.com/BIKASHKRISHNAPANGA",
     location: "Gopalpur on Sea, Ganjam, Odisha",
     photo: "bikash-photo.jpg",
-    resumeHref: "Bikash_Krishna_Panga_Resume_Updated-2.pdf",
+    resumeHref: "Bikash_Krishna_Panga_Resume-2.pdf",
     summary: "Web Developer with hands-on internship experience across React.js, Node.js, and WordPress. Built a customizable rich-text editor that cut page load time by 76%, and led a student sponsorship initiative that raised ₹4 lakh from 6 sponsors across 31 schools, engaging 3,000+ students."
   };
 
@@ -576,7 +576,7 @@
   };
 
   // Alias for original revised resume filename
-  VFS["Bikash_Krishna_Panga_Resume_Updated-2.pdf"] = VFS["resume.pdf"];
+  VFS["Bikash_Krishna_Panga_Resume-2.pdf"] = VFS["resume.pdf"];
 
   /* ------------------------------------------------------------------ */
   /*  HTML builders                                                     */
@@ -873,7 +873,7 @@
       output: function () {
         return '<div><div class="cyan bold lg-t" style="margin-bottom:8px">📄 Resume of Bikash Krishna Panga</div>' +
           panel(
-            '<div class="between sm-t mb"><div><span class="green bold">Bikash_Krishna_Panga_Resume_Updated-2.pdf</span> <span class="muted sm-t">(582 KB)</span></div><span class="badge">Verified PDF</span></div>' +
+            '<div class="between sm-t mb"><div><span class="green bold">Bikash_Krishna_Panga_Resume-2.pdf</span> <span class="muted sm-t">(582 KB)</span></div><span class="badge">Verified PDF</span></div>' +
             '<div class="gray mb sm-t">Full-Stack Web Developer — React.js, Node.js, WordPress. Covers complete experience, projects, leadership, and education.</div>' +
             '<div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:16px">' +
             '<a class="btn btn-green" href="' + PROFILE.resumeHref + '" download="Bikash_Krishna_Panga_Resume.pdf">📥 Download Resume (PDF)</a>' +
@@ -897,7 +897,7 @@
       description: "List files and sections (interactive)",
       output: function (args) {
         var isLong = args && (args.indexOf("-l") !== -1 || args.indexOf("-la") !== -1 || args.indexOf("-al") !== -1);
-        var fileKeys = Object.keys(VFS).filter(function (k) { return k !== "Bikash_Krishna_Panga_Resume_Updated-2.pdf"; });
+        var fileKeys = Object.keys(VFS).filter(function (k) { return k !== "Bikash_Krishna_Panga_Resume-2.pdf"; });
 
         if (isLong) {
           var rows = fileKeys.map(function (k) {
@@ -931,7 +931,7 @@
           return '<div><div class="yellow bold mb">Usage: cat &lt;filename&gt;</div>' +
             '<div class="gray sm-t mb">Available files in workspace:</div>' +
             '<div class="chips">' +
-            Object.keys(VFS).filter(function (k) { return k !== "Bikash_Krishna_Panga_Resume_Updated-2.pdf"; }).map(function (k) {
+            Object.keys(VFS).filter(function (k) { return k !== "Bikash_Krishna_Panga_Resume-2.pdf"; }).map(function (k) {
               return '<span class="cmd-pill" onclick="runCmd(\'cat ' + k + '\')">' + k + '</span>';
             }).join(" ") +
             '</div></div>';
@@ -951,7 +951,7 @@
           return '<div class="yellow">Usage: open &lt;filename | resume | github | linkedin | email | website&gt;</div>';
         }
         target = target.trim().toLowerCase().replace(/^\.\//, "");
-        if (target === "resume" || target === "resume.pdf" || target === "Bikash_Krishna_Panga_Resume_Updated-2.pdf") {
+        if (target === "resume" || target === "resume.pdf" || target === "Bikash_Krishna_Panga_Resume-2.pdf") {
           window.open(PROFILE.resumeHref, "_blank");
           return '<div class="green">✓ Opening resume PDF in a new tab... <a href="' + PROFILE.resumeHref + '" target="_blank">Click here if not redirected</a></div>';
         } else if (target === "github" || target === "git") {
@@ -990,7 +990,7 @@
           '├── 🎓 <span class="cmd-pill" onclick="runCmd(\'cat education.txt\')">education.txt</span>',
           '├── 🏆 <span class="cmd-pill" onclick="runCmd(\'cat achievements.md\')">achievements.md</span>',
           '├── 📫 <span class="cmd-pill" onclick="runCmd(\'cat contact.info\')">contact.info</span>',
-          '├── 📑 <span class="cmd-pill" onclick="runCmd(\'cat resume.pdf\')">resume.pdf</span> <span class="muted">-> Bikash_Krishna_Panga_Resume_Updated-2.pdf</span>',
+          '├── 📑 <span class="cmd-pill" onclick="runCmd(\'cat resume.pdf\')">resume.pdf</span> <span class="muted">-> Bikash_Krishna_Panga_Resume-2.pdf</span>',
           '├── 🖼️ <span class="cmd-pill" onclick="runCmd(\'cat bikash-photo.jpg\')">bikash-photo.jpg</span>',
           '├── ⚡ <span class="cmd-pill" onclick="runCmd(\'cat vite.svg\')">vite.svg</span>',
           '├── 📦 <span class="cmd-pill" onclick="runCmd(\'cat package.json\')">package.json</span>',
@@ -1296,7 +1296,7 @@
     if (v.indexOf("cat ") === 0 || v.indexOf("open ") === 0 || v.indexOf("view ") === 0) {
       var prefix = v.split(/\s+/)[0] + " ";
       var arg = v.slice(prefix.length).trim();
-      var fKeys = Object.keys(VFS).filter(function (k) { return k !== "Bikash_Krishna_Panga_Resume_Updated-2.pdf"; });
+      var fKeys = Object.keys(VFS).filter(function (k) { return k !== "Bikash_Krishna_Panga_Resume-2.pdf"; });
       matches = fKeys
         .filter(function (f) { return !arg || f.indexOf(arg) === 0; })
         .slice(0, 6)
@@ -1351,7 +1351,7 @@
       if (cur.indexOf("cat ") === 0 || cur.indexOf("open ") === 0 || cur.indexOf("view ") === 0) {
         var pfx = cur.split(/\s+/)[0] + " ";
         var filePart = cur.slice(pfx.length).trim();
-        var fNames = Object.keys(VFS).filter(function (k) { return k !== "Bikash_Krishna_Panga_Resume_Updated-2.pdf"; });
+        var fNames = Object.keys(VFS).filter(function (k) { return k !== "Bikash_Krishna_Panga_Resume-2.pdf"; });
         var fileMatches = fNames.filter(function (f) { return f.indexOf(filePart) === 0; });
         if (fileMatches.length === 1) {
           input.value = pfx + fileMatches[0];
